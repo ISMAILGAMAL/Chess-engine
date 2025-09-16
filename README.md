@@ -55,3 +55,63 @@ Source: https://chrisbutner.github.io/ChessCoach/high-level-explanation.html
 ![First Theme](screen4.png)
 ![First Theme](screen5.png)
 
+
+## Contributors
+
+<table>
+  <tbody>
+    <table>
+  <tbody>
+    <tr>
+      <td align="center" valign="top" width="14.28%">
+      <a href="https://github.com/AhmedMostafa81">
+      <img src="https://avatars.githubusercontent.com/u/157212041?v=4?s=100" width="100px;" alt="AhmedPlusPlus"/>
+      <br /><sub><b>AhmedPlusPlus</b></sub></a><br />
+      <a href="#" title="Code">💻</a>
+      <a href="#" title="Giving Ideas">💡</a>
+      <a href="#" title="Testing">⚠️</a>
+      <td align="center" valign="top" width="14.28%">
+      <a href="https://github.com/JoudyHossam">
+      <img src="https://avatars.githubusercontent.com/u/165212444?v=4?s=100"
+      width="100px;" alt="JoudyHossam">
+      <br /><sub><b>JoudyHossam</b></sub></a><br />
+      <a href="#" title="Code">💻</a>
+      <a href="#" title="Design & GUI">🎨</a>
+      <a href="#" title="Testing">⚠️</a>
+      <td align="center" valign="top" width="14.28%">
+      <a href="https://github.com/ISMAILGAMAL">
+      <img src="https://avatars.githubusercontent.com/u/124633678?v=4?s=100" width="100px;" alt="Ismail Gamal"/>
+      <br /><sub><b>Ismail Gamal</b></sub></a><br />
+      <a href="#" title="Code">💻</a> 
+      <a href="#" title="Bug reports">🐛</a>
+      <a href="#" title="Giving Ideas">💡</a>
+      </td>
+      <td align="center" valign="top" width="14.28%">
+      <a href="https://github.com/A55AF"><img src="https://avatars.githubusercontent.com/u/153842391?v=4?s=100" width="100px;" alt="Mahmoud Assaf"/>
+      <br /><sub><b>Mahmoud Assaf</b></sub></a><br />
+      <a href="#" title="Code">💻</a>
+      <a href="#" title="Design & GUI">🎨</a>
+      <a href="#" title="Testing">⚠️</a>
+      </td>
+      <td align="center" valign="top" width="14.28%">
+      <a href="https://github.com/BassmalaAbood">
+      <img src="https://avatars.githubusercontent.com/u/163205890?v=4?s=100" width="100px;" alt="Bassmala Abood"/>
+      <br /><sub><b>Bassmala Abood</b></sub></a><br />
+      <a href="#" title="Code">💻</a>
+      <a href="#" title="Documentation">📖</a>
+      <a href="#" title="Giving Ideas">💡</a>
+      </td>
+      <td align="center" valign="top" width="14.28%">
+      <a href="https://github.com/OMNIA-ibrahiim">
+      <img src="https://avatars.githubusercontent.com/u/145044752?v=4?s=100" width="100px;" alt="Omnia Ibrahim"/>
+      <br /><sub><b>Omnia Ibrahim</b></sub></a><br />
+      <a href="#" title="Code">💻</a>
+      <a href="#" title="Design & GUI">🎨</a>
+      <a href="#" title="Documentation">📖</a>
+      <a href="#" title="Giving Ideas">💡</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+  </tbody>
+</table>
